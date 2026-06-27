@@ -1,0 +1,12 @@
+.App {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex: 1;
+    min-height: calc(100vh - 200px);
+}
+
+/* Removed problematic global dark mode styles that were affecting light mode */
